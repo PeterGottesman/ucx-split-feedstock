@@ -35,7 +35,7 @@ outputs:
         - autoconf
         - libtool
         - make
-        - pkg-config
+        - pkgconf
         - libgomp
       host:
         - cuda-version {{ cuda_compiler_version }}
