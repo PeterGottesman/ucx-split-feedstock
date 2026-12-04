@@ -66,7 +66,7 @@ outputs:
         - ucx_info -v  # [not ppc64le]
     about:
       home: https://openucx.org
-      license: BSD-3-Clause AND MIT
+      license: BSD-3-Clause
       license_family: BSD
       license_file:
         - LICENSE
@@ -77,7 +77,7 @@ outputs:
 
 about:
   home: https://github.com/openucx/ucx
-  license: BSD-3-Clause AND MIT
+  license: BSD-3-Clause
   license_family: BSD
   license_file:
     - LICENSE
